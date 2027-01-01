@@ -30,7 +30,7 @@ let codigoLanche = document.getElementById("codigo")
             
                         break
                     case 2 : 
-                        nome = "Cachooro Quente"
+                        nome = "Cachorro Quente"
                         preco = 12
 
                         break
@@ -51,7 +51,7 @@ let codigoLanche = document.getElementById("codigo")
                 let valorTotal = quantidade * preco
                 res.innerHTML = `O lanche escolhido foi: ${nome}<br>
                 A quantidade pedida foi: ${quantidade}<br>
-                O valor final sera de R$${valorTotal.toFixed(2)}`
+                O valor final sera de R$${valorTotal.toFixed(2).replace(".",",")}`
             }
             
 

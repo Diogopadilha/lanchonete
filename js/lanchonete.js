@@ -30,7 +30,7 @@ let codigoLanche = document.getElementById("codigo")
             
                         break
                     case 2 : 
-                        nome = "Cachorro Quente"
+                        nome = "Cachorro-Quente"
                         preco = 12
 
                         break
